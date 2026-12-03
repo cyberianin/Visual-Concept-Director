@@ -116,4 +116,4 @@ The skill follows the [Agent Skills format](https://agentskills.io/specification
 
 ## License
 
-[MIT](LICENSE) © 2026 cyberianin.
+[MIT](LICENSE) © 2026 [cyberianin](https://github.com/cyberianin).
